@@ -1,0 +1,9 @@
+name: vi_devops
+
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports: 
+      - "8001:8000"
+    stop_grace_period: 10s

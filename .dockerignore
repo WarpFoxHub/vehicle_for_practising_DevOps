@@ -1,0 +1,31 @@
+# Артефакты работы программы (скачанные файлы)
+**/downloads/
+
+# Python-кеш
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Виртуальное окружение и секреты
+.venv/
+venv/
+.env
+
+# Git, CI, IDE
+.git/
+.gitignore
+.github/
+.idea/
+.vscode/
+
+
+tests/
+pytest.ini
+requirements-dev.txt
+.flake8
+Dockerfile
+.dockerignore
+compose.yaml
+README.md
